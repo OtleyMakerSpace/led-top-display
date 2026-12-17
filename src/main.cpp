@@ -114,7 +114,7 @@ void loop()
   const uint8_t bufSize = 5;
   char buf[bufSize];
 
-  const uint8_t Y= 22;
+  const uint8_t Y= 23;
   matrix.setTextColor(white);
   matrix.setFont(&FreeSans12pt7b);
   matrix.setCursor(3, Y);
