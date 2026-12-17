@@ -1,5 +1,13 @@
 // save this as config.h, and add your own settings
 
+// Wi-Fi settings
+const char *WIFI_SSID = "your wi-fi SSID goes here";
+const char *WIFI_PASSWORD = "your wi-fi password goes here";
+
+// time settings
+const char *TIME_NTP_SERVER = "uk.pool.ntp.org";
+const char *TIME_ZONE = "GMT0BST,M3.5.0/1,M10.5.0"; // Europe/London
+
 // ESP32 to HUB75 panel wiring
 // this is "ESP32_FORUM_PINOUT"
 const int8_t HUB75_R1_PIN = GPIO_NUM_2;
