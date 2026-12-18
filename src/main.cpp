@@ -115,14 +115,16 @@ void loop()
   char buf[bufSize];
 
   const uint8_t Y= 23;
-  matrix.setTextColor(white);
   matrix.setFont(&FreeSans12pt7b);
+  matrix.setTextColor(blue);
   matrix.setCursor(3, Y);
   strftime(buf, bufSize, "%H", &timeinfo);
   matrix.print(buf);
+  matrix.setTextColor(white);
   matrix.setCursor(29, Y);
   matrix.print(":");
   strftime(buf, bufSize, "%M", &timeinfo);
+  matrix.setTextColor(orange);
   matrix.setCursor(35, Y);
   matrix.print(buf);
 
