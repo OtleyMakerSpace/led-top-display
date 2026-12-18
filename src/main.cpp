@@ -90,12 +90,12 @@ void loop()
   matrix.clearScreen();
 
   // blank the display at night
-  // if (timeinfo.tm_hour < 8 || timeinfo.tm_hour > 21)
-  // {
-  //   matrix.flipDMABuffer();
-  //   delay(50);
-  //   return;
-  // }
+  if (timeinfo.tm_hour < 8 || timeinfo.tm_hour > 21)
+  {
+    matrix.flipDMABuffer();
+    delay(1000);
+    return;
+  }
 
   for (uint8_t x = 0; x < PANE_WIDTH; x++)
   {
@@ -114,7 +114,7 @@ void loop()
   const uint8_t bufSize = 5;
   char buf[bufSize];
 
-  const uint8_t Y= 23;
+  const uint8_t Y = 23;
   matrix.setFont(&FreeSans12pt7b);
   matrix.setTextColor(blue);
   matrix.setCursor(3, Y);
